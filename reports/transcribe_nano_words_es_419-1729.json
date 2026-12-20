@@ -1,0 +1,357 @@
+{
+  "text": "Por ejemplo, todos los años los alumnos de la Escuela Bennett en Carolina del Norte diseñan una página web acerca de su viaje a la capital del estado, y cada año la página se actualiza, pero se conservan en línea las versiones previas en la forma de álbum de recuerdos.",
+  "chunks": [
+    {
+      "text": "Por",
+      "timestamp": [
+        2.54,
+        2.67
+      ]
+    },
+    {
+      "text": "ejemplo,",
+      "timestamp": [
+        2.67,
+        3.23
+      ]
+    },
+    {
+      "text": "todos",
+      "timestamp": [
+        3.6,
+        3.83
+      ]
+    },
+    {
+      "text": "los",
+      "timestamp": [
+        3.83,
+        4.01
+      ]
+    },
+    {
+      "text": "años",
+      "timestamp": [
+        4.01,
+        4.42
+      ]
+    },
+    {
+      "text": "los",
+      "timestamp": [
+        4.53,
+        4.76
+      ]
+    },
+    {
+      "text": "alumnos",
+      "timestamp": [
+        4.76,
+        5.18
+      ]
+    },
+    {
+      "text": "de",
+      "timestamp": [
+        5.18,
+        5.26
+      ]
+    },
+    {
+      "text": "la",
+      "timestamp": [
+        5.26,
+        5.36
+      ]
+    },
+    {
+      "text": "Escuela",
+      "timestamp": [
+        5.36,
+        5.8
+      ]
+    },
+    {
+      "text": "Bennett",
+      "timestamp": [
+        5.8,
+        6.19
+      ]
+    },
+    {
+      "text": "en",
+      "timestamp": [
+        6.2,
+        6.38
+      ]
+    },
+    {
+      "text": "Carolina",
+      "timestamp": [
+        6.38,
+        6.87
+      ]
+    },
+    {
+      "text": "del",
+      "timestamp": [
+        6.87,
+        7.01
+      ]
+    },
+    {
+      "text": "Norte",
+      "timestamp": [
+        7.01,
+        7.45
+      ]
+    },
+    {
+      "text": "diseñan",
+      "timestamp": [
+        7.97,
+        8.59
+      ]
+    },
+    {
+      "text": "una",
+      "timestamp": [
+        8.64,
+        8.84
+      ]
+    },
+    {
+      "text": "página",
+      "timestamp": [
+        8.84,
+        9.3
+      ]
+    },
+    {
+      "text": "web",
+      "timestamp": [
+        9.3,
+        9.56
+      ]
+    },
+    {
+      "text": "acerca",
+      "timestamp": [
+        9.61,
+        10.04
+      ]
+    },
+    {
+      "text": "de",
+      "timestamp": [
+        10.04,
+        10.1
+      ]
+    },
+    {
+      "text": "su",
+      "timestamp": [
+        10.1,
+        10.31
+      ]
+    },
+    {
+      "text": "viaje",
+      "timestamp": [
+        10.31,
+        10.71
+      ]
+    },
+    {
+      "text": "a",
+      "timestamp": [
+        10.76,
+        10.84
+      ]
+    },
+    {
+      "text": "la",
+      "timestamp": [
+        10.84,
+        10.95
+      ]
+    },
+    {
+      "text": "capital",
+      "timestamp": [
+        10.95,
+        11.42
+      ]
+    },
+    {
+      "text": "del",
+      "timestamp": [
+        11.42,
+        11.54
+      ]
+    },
+    {
+      "text": "estado,",
+      "timestamp": [
+        11.54,
+        11.97
+      ]
+    },
+    {
+      "text": "y",
+      "timestamp": [
+        12.76,
+        12.84
+      ]
+    },
+    {
+      "text": "cada",
+      "timestamp": [
+        12.84,
+        13.18
+      ]
+    },
+    {
+      "text": "año",
+      "timestamp": [
+        13.19,
+        13.52
+      ]
+    },
+    {
+      "text": "la",
+      "timestamp": [
+        13.59,
+        13.73
+      ]
+    },
+    {
+      "text": "página",
+      "timestamp": [
+        13.73,
+        14.13
+      ]
+    },
+    {
+      "text": "se",
+      "timestamp": [
+        14.13,
+        14.25
+      ]
+    },
+    {
+      "text": "actualiza,",
+      "timestamp": [
+        14.25,
+        14.83
+      ]
+    },
+    {
+      "text": "pero",
+      "timestamp": [
+        15.32,
+        15.52
+      ]
+    },
+    {
+      "text": "se",
+      "timestamp": [
+        15.52,
+        15.67
+      ]
+    },
+    {
+      "text": "conservan",
+      "timestamp": [
+        15.67,
+        16.33
+      ]
+    },
+    {
+      "text": "en",
+      "timestamp": [
+        16.42,
+        16.67
+      ]
+    },
+    {
+      "text": "línea",
+      "timestamp": [
+        16.67,
+        17.04
+      ]
+    },
+    {
+      "text": "las",
+      "timestamp": [
+        17.04,
+        17.23
+      ]
+    },
+    {
+      "text": "versiones",
+      "timestamp": [
+        17.23,
+        17.87
+      ]
+    },
+    {
+      "text": "previas",
+      "timestamp": [
+        18.3,
+        18.82
+      ]
+    },
+    {
+      "text": "en",
+      "timestamp": [
+        19.46,
+        19.68
+      ]
+    },
+    {
+      "text": "la",
+      "timestamp": [
+        19.68,
+        19.78
+      ]
+    },
+    {
+      "text": "forma",
+      "timestamp": [
+        19.78,
+        20.21
+      ]
+    },
+    {
+      "text": "de",
+      "timestamp": [
+        20.21,
+        20.32
+      ]
+    },
+    {
+      "text": "álbum",
+      "timestamp": [
+        20.32,
+        20.63
+      ]
+    },
+    {
+      "text": "de",
+      "timestamp": [
+        20.63,
+        20.77
+      ]
+    },
+    {
+      "text": "recuerdos.",
+      "timestamp": [
+        20.77,
+        21.36
+      ]
+    }
+  ],
+  "unaligned_words": [],
+  "alignment_error": null
+}
