@@ -226,3 +226,9 @@ __marimo__/
 
 # Local agent tooling
 .atl
+
+# Project: model weights and audio data (keep folders via .gitkeep)
+models/*
+!models/.gitkeep
+data/*
+!data/.gitkeep
