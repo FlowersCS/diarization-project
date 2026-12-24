@@ -73,6 +73,7 @@ Sin audio propio, usa una muestra en español de 10 s que viene con el modelo
 
 ```
 data/        audios de prueba (ignorados por git)
+docs/        imágenes y material de documentación
 models/      pesos de los modelos (ignorados por git)
 notebooks/   notebooks de prueba
 reports/     salidas generadas (transcripciones, tiempos)
